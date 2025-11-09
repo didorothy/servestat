@@ -1,0 +1,16 @@
+port = 3000
+
+[status.docker]
+type = "docker"
+container_name = "restreamer"
+image = "datarhei/restreamer:latest"
+arguments = [
+    "-e",
+    "RS_USERNAME=admin",
+    "-e",
+    "RS_PASSWORD=datarhei",
+    "-p",
+    "8080:8080",
+    "-v",
+    "/mnt/restreamer/db:/restreamer/db"
+]

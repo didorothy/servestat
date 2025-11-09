@@ -1,0 +1,10 @@
+[package]
+name = "servestat"
+description = "A tool for showing the status of a service with tools to start or restart it."
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = "0.8.6"
+minijinja = {version = "2.12.0", features = ["loader"] }
+tokio = { version = "1.48.0", features = ["full"] }
