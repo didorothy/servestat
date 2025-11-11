@@ -20,8 +20,8 @@ fn copy_recursively(source: impl AsRef<Path>, destination: impl AsRef<Path>) -> 
 }
 
 fn main() {
-    let exe_path = env::current_exe().unwrap(); // NOTE: we want to panic if we cannot get the current executable.
-    let root_dir = exe_path.parent().unwrap();
+    //let exe_path = env::current_exe().unwrap(); // NOTE: we want to panic if we cannot get the current executable.
+    //let root_dir = exe_path.parent().unwrap();
 
     let cargo_manifest_dir = env::var("CARGO_MANIFEST_DIR").unwrap();
     let profile = env::var("PROFILE").unwrap();
